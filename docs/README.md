@@ -17,3 +17,4 @@ Taskman’s own docs remain the source of truth for the API: [https://github.com
 5. [architecture.md](architecture.md) — Feature folders and imports.
 6. [client.md](client.md) — How the SPA talks to Taskman.
 7. [workflow.md](workflow.md) — How changes are planned, verified, and committed.
+8. [prompt.md](prompt.md) — Human blueprint for prompting agents. Agents do not start here.
