@@ -37,7 +37,7 @@ The dev server starts, the shell follows the design docs, and light/dark works o
 
 ## Notes
 
-Ask for one implementation, or a short sequence of implementations. The agent will plan, wait for approval, then work one item at a time, as described in [workflow.md](workflow.md).
+Ask for one implementation, or a short sequence of implementations. The agent follows [workflow.md](workflow.md): it decides ordinary questions itself and asks only when it needs your opinion.
 
 Do not paste the design, architecture, or client rules into the prompt. Point at `AGENTS.md` and state the goal.
 
